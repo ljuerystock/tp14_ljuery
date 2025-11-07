@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP14_LJUERY</title>
+    <link href="style.css" rel="stylesheet">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="page">
+        <div class="facture">
+
+        <header>
+            <div class="img">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCvh-j7HsTHJ8ZckknAoiZMx9VcFmsFkv72g&s" width="110px" height="110px">
+            </div>
+
+            <section class="section">
+                <div class="sec-r">
+                    <ul> 
+                        Date création: 07/11/2025<br>
+                        N° Facture:<br>
+                    </ul>
+                </div>
+            </section>
+        </header>
+
+            <section class="section">
+                <div class="sec-left">
+                    <h4>Destinataire</h4>
+                <ul>
+                    <label for="inf">Nom</label>
+                    <input type="text" id="c1"><br>
+                    <label for="inf">Nom de la société</label>
+                    <input type="text" id="c2"><br>
+                    <label for="inf">Adresse postale</label>
+                    <input type="text" id="c3"><br>
+                    <label for="inf">N° Téléphone</label>
+                    <input type="text" id="c4"><br>
+                    <label for="inf">Email</label>
+                    <input type="text" id="c5"><br>
+                </ul>
+                </div>
+
+                <div class="sec-right">
+                    <h4>Envoyer à</h4>
+                <ul>
+                    <label for="inf">Nom</label>
+                    <input type="text" id="c6"><br>
+                    <label for="inf">Nom de la société</label>
+                    <input type="text" id="c7"><br>
+                    <label for="inf">Adresse postale</label>
+                    <input type="text" id="c8"><br>
+                    <label for="inf">N° Téléphone</label>
+                    <input type="text" id="c9"><br>
+                    <label for="inf">Email</label>
+                    <input type="text" id="c10"><br>
+                </ul>
+                </div>
+            </section>
+
+            <section class="section">
+                <table>
+                <tr>
+                    <th>Article</th>
+                    <th>Quantité</th>
+                    <th>Prix</th>
+                    <th>Résultat</th>
+                </tr>
+
+                    <tr>
+                        <td><input type="text" id="l1"></td> 
+                        <td><input type="number" id="l2"></td>
+                        <td><input type="number" id="l3"></td>
+                        <td><input type="number" id="l4"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="text" id="l5"></td>
+                        <td><input type="number" id="l6"></td>
+                        <td><input type="number" id="l7"></td>
+                        <td><input type="number" id="l8"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="text" id="l9"></td>
+                        <td><input type="number" id="l10"></td>
+                        <td><input type="number" id="l11"></td>
+                        <td><input type="number" id="l12"></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><input type="number" id="l13"></td>
+                    </tr>
+                </table>
+                
+            <button onclick="reset()">Réinitialiser</button>
+            <button onclick="result()">Résultat</button>
+            <button onclick="print();">Impression</button>
+            <button>
+                <a href="https://ljuerystock.github.io/portfolio_juery_lucas/">Retour</a>
+            </button>
+            </section>
+            
+        </div>
+    </div>
+
+</body>
+</html>
